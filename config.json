@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "routercrocess",
+        "uuid": 1061886,
+        "checksum": "mpx6zd"
+    },
+    "settings": {
+        "retries": 1,
+        "enabled": false,
+        "mode": "production"
+    }
+}
